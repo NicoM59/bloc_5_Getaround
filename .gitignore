@@ -1,0 +1,9 @@
+data/*
+!data/raw/
+!data/raw/get_around_delay_analysis.xlsx
+!data/raw/get_around_pricing_project.csv
+.env
+__pycache__/
+.ipynb_checkpoints/
+.venv/ 
+venv/
